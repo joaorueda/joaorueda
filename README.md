@@ -1,16 +1,36 @@
-## Hi there 👋
+# João Marcos Rueda
 
-<!--
-**joaorueda/joaorueda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor Full Stack Sênior | Java e Node.js (NestJS)**
 
-Here are some ideas to get you started:
+Mais de 20 anos em Tecnologia da Informação, com foco em microsserviços, modernização de sistemas legados e integrações. Passei pelos setores de pagamentos, telecomunicações, varejo e educação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A maior parte do meu código está em repositórios privados. Abaixo, um resumo do que faço.
+
+## Atualmente
+
+- Desenvolvedor Sênior, com microsserviços em NestJS e Java
+- Co-owner da [**InPacktu**](https://inpacktu.com.br), em projetos pontuais paralelos
+- MBA em Gestão de Projetos (FESL), com término previsto para 2027
+
+## Projetos
+
+| Projeto | O que é |
+| --- | --- |
+| [e-negocio](https://enegocio.app) | SaaS multi-tenant de vitrines online, com vendas e agendamento (Go, Fiber, PostgreSQL, React) |
+| [InpckTools](https://snapcraft.io/inpktools) | Ferramentas para desenvolvedores no Linux: gerenciador SSH, gerador de mocks, cofre criptografado e transferência P2P |
+| SpoolX | App Android para calcular o preço de peças impressas em 3D |
+| Inpacktu OCEAN | App Android de perfil comportamental para RH |
+| Inpacktu Ponto CLT | App Android de ponto eletrônico |
+
+## Stack
+
+- **Linguagens:** Java, TypeScript, Go, Python, Kotlin, Dart, Delphi
+- **Back-end:** Spring Boot, NestJS, Node.js
+- **Front-end:** Angular, React, Vue.js
+- **Dados e mensageria:** PostgreSQL, Oracle, MongoDB, Redis, Kafka, RabbitMQ
+- **DevOps:** Docker, Kubernetes, OpenShift, Jenkins, Linux
+- **IA:** LLM com Ollama, RAG
+
+## Contato
+
+[LinkedIn](https://linkedin.com/in/joao-rueda-developer) · joaomarcosrueda@gmail.com
