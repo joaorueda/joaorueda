@@ -18,6 +18,8 @@ A maior parte do meu código está em repositórios privados. Abaixo, um resumo 
 | --- | --- |
 | [e-negocio](https://enegocio.app) | SaaS multi-tenant de vitrines online, com vendas e agendamento (Go, Fiber, PostgreSQL, React) |
 | [InpckTools](https://snapcraft.io/inpktools) | Ferramentas para desenvolvedores no Linux: gerenciador SSH, gerador de mocks, cofre criptografado e transferência P2P |
+| [NegócioCerto](https://negociocerto.app) | App Android (Flutter) de PDV, estoque, financeiro e CRM offline-first para pequeno comércio, com site em Go e assinatura via Google Play Billing |
+| Inpacktu Academia | ERP local para academias, com alunos, contratos, planos e acesso por catraca |
 | SpoolX | App Android para calcular o preço de peças impressas em 3D |
 | Inpacktu OCEAN | App Android de perfil comportamental para RH |
 | Inpacktu Ponto CLT | App Android de ponto eletrônico |
